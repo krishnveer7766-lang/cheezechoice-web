@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cheezECHOICE : Premium Food Delivery</title>
+    <meta name="description" content="Fast & best food delivery services in your town. Order fresh meals delivered in 30 minutes with live tracking.">
+    <link rel="shortcut icon" href="ASSETS/assets/images/cheezECHOICE.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    
+    <!-- External Libraries -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-inner">
+            <div class="spinner"></div>
+            <div class="loader-logo">cheez<span>ECHOICE</span></div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="main-header">
+        <nav class="navbar navbar-expand-lg container">
+            <a class="navbar-brand" href="#">
+                <img src="ASSETS/assets/images/cheezECHOICE.png" alt="Logo">
+                <span class="brand-text">cheez<span>ECHOICE</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav">
+                <span class="navbar-toggler-icon"><i class="fas fa-bars"></i></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ml-auto align-items-center">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#why-choose-us" class="nav-link">About us</a></li>
+                    <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Partner with us</a></li>
+                    <li class="nav-item ml-lg-3">
+                        <a href="#" class="btn-custom purple-btn">Careers</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <!-- Decorative burger panel – top right -->
+        <div class="hero-food-panel">
+            <img src="ASSETS/assets/images/hero_burger.png" alt="Burger" class="hero-burger-img">
+        </div>
+        <!-- Soft blob shapes -->
+        <div class="blob-shape shape-1"></div>
+        <div class="blob-shape shape-2"></div>
+
+        <div class="container hero-container">
+            <div class="row align-items-center">
+                <!-- Left: text -->
+                <div class="col-lg-6 hero-text-col" data-aos="fade-right" data-aos-duration="900">
+                    <div class="hero-count-badge">5000+ Dishes.</div>
+                    <div class="typing-container">
+                        <span id="typed-text"></span>
+                    </div>
+                    <h1 class="hero-title">Fast &amp; best <span class="highlight">food delivery</span> services in your town</h1>
+                    <p class="hero-subtitle">We commit to delivering your food to you within 30 minutes.</p>
+                    <div class="hero-btns">
+                        <a href="#" class="app-store-btn">
+                            <i class="fab fa-google-play"></i>
+                            <div class="btn-text"><small>GET IT ON</small><strong>Google Play</strong></div>
+                        </a>
+                        <a href="#" class="app-store-btn">
+                            <i class="fab fa-apple"></i>
+                            <div class="btn-text"><small>Download on the</small><strong>App Store</strong></div>
+                        </a>
+                    </div>
+                </div>
+                <!-- Right: phone mockup over food image -->
+                <div class="col-lg-6 hero-img-col" data-aos="fade-left" data-aos-duration="900" data-aos-delay="100">
+                    <div class="hero-phone-wrapper">
+                        <img src="ASSETS/assets/images/hero_image.webp" alt="App Preview" class="hero-phone floating">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us" class="why-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="badge-pill-custom">WHY USE CHEEZECHOICE</span>
+                <h2 class="section-title">Why choose us</h2>
+                <p class="section-subtitle">CheezECHOICE delivers fresh, high-quality meals in 30 minutes with real-time tracking. Enjoy convenience, premium flavors, and seamless service!</p>
+            </div>
+            <div class="row mt-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="feature-item" data-aos="fade-right" data-aos-delay="100">
+                        <div class="feature-icon">
+                            <img src="ASSETS/assets/images/whyicon1.webp" alt="30min">
+                        </div>
+                        <div class="feature-text">
+                            <h3>Delivery in 30 min</h3>
+                            <p>Get your favorite meals delivered fresh and fast to your door in just 30 minutes! Enjoy the convenience!</p>
+                        </div>
+                    </div>
+                    <div class="feature-item" data-aos="fade-right" data-aos-delay="200">
+                        <div class="feature-icon">
+                            <img src="ASSETS/assets/images/whyicon2.webp" alt="Quality">
+                        </div>
+                        <div class="feature-text">
+                            <h3>Quality Food</h3>
+                            <p>Enjoy premium meals from top local restaurants, expertly crafted to satisfy your taste and elevate your dining experience!</p>
+                        </div>
+                    </div>
+                    <div class="feature-item" data-aos="fade-right" data-aos-delay="300">
+                        <div class="feature-icon">
+                            <img src="ASSETS/assets/images/whyicon3.webp" alt="Tracking">
+                        </div>
+                        <div class="feature-text">
+                            <h3>Track Live Map</h3>
+                            <p>Easily track your order in real-time with our live map feature, ultimate convenience and keeping you updated every step!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center" data-aos="zoom-in">
+                    <img src="ASSETS/assets/images/features_frame.webp" alt="App Preview" class="img-fluid features-frame floating">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Dishes / Menu Section -->
+    <section id="menu" class="menu-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="badge-pill-custom">YUMMY DISHES!</span>
+                <h2 class="section-title">Access over 1000+ dishes with just a tap</h2>
+                <p class="section-subtitle">From comforting classics to gourmet creations, satisfy every craving with a vast selection of meals.</p>
+            </div>
+
+            <!-- Aesthetic Menu Grid -->
+            <div class="menu-grid mt-5">
+                <div class="row">
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-card">
+                            <div class="menu-img">
+                                <img src="Aesthetic_Food_Images/Wood_Fired_Margherita.jpg" alt="Margherita Pizza">
+                                <div class="price-tag">&#8377;499</div>
+                            </div>
+                            <div class="menu-info">
+                                <h4>Wood Fired Margherita</h4>
+                                <p>Classic Neapolitan style with fresh basil and mozzarella.</p>
+                                <button class="add-to-cart">Order Now <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-card">
+                            <div class="menu-img">
+                                <img src="Aesthetic_Food_Images/Carbonara_Classica.jpg" alt="Pasta Carbonara">
+                                <div class="price-tag">&#8377;349</div>
+                            </div>
+                            <div class="menu-info">
+                                <h4>Carbonara Classica</h4>
+                                <p>Authentic Italian pasta with pecorino and creamy egg yolk.</p>
+                                <button class="add-to-cart">Order Now <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="menu-card">
+                            <div class="menu-img">
+                                <img src="Aesthetic_Food_Images/Truffle_Mushroom_Pizza.jpg" alt="Truffle Pizza">
+                                <div class="price-tag">&#8377;599</div>
+                            </div>
+                            <div class="menu-info">
+                                <h4>Truffle Mushroom Pizza</h4>
+                                <p>Earthly flavors of wild mushrooms with premium truffle oil.</p>
+                                <button class="add-to-cart">Order Now <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== FULL-WIDTH CSS Marquee Dishes Slider ===== -->
+        <div class="dishes-marquee-section mt-5">
+            <div class="dishes-marquee-wrapper">
+                <div class="dishes-marquee-track">
+                    <!-- Set 1 -->
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish1.webp" alt="Dish 1"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish2.webp" alt="Dish 2"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish3.webp" alt="Dish 3"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish4.webp" alt="Dish 4"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish5.webp" alt="Dish 5"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish6.webp" alt="Dish 6"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish7.webp" alt="Dish 7"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish8.webp" alt="Dish 8"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish9.webp" alt="Dish 9"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish10.webp" alt="Dish 10"></div>
+                    <!-- Set 2 (duplicate for seamless infinite loop) -->
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish1.webp" alt="Dish 1"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish2.webp" alt="Dish 2"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish3.webp" alt="Dish 3"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish4.webp" alt="Dish 4"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish5.webp" alt="Dish 5"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish6.webp" alt="Dish 6"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish7.webp" alt="Dish 7"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish8.webp" alt="Dish 8"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish9.webp" alt="Dish 9"></div>
+                    <div class="dish-slide"><img src="ASSETS/assets/images/dish10.webp" alt="Dish 10"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="text-center mt-5" data-aos="fade-up">
+                <p class="tagline">Food at your fingertips!</p>
+                <div class="hero-btns justify-content-center">
+                    <a href="#" class="app-store-btn">
+                        <i class="fab fa-google-play"></i>
+                        <div class="btn-text"><small>GET IT ON</small><strong>Google Play</strong></div>
+                    </a>
+                    <a href="#" class="app-store-btn">
+                        <i class="fab fa-apple"></i>
+                        <div class="btn-text"><small>Download on the</small><strong>App Store</strong></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-section section-padding dark-theme">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="badge-pill-custom light">EASY STEPS</span>
+                <h2 class="section-title text-white">How it Works</h2>
+                <p class="section-subtitle text-white-50">Enjoy a seamless food ordering experience in just a few simple steps.</p>
+            </div>
+            <div class="row mt-5">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-card">
+                        <div class="step-img">
+                            <img src="ASSETS/assets/images/how1.webp" alt="Step 1">
+                        </div>
+                        <div class="step-content">
+                            <h3>Download App & create a free account</h3>
+                            <p>Get started in just a few taps! Sign up for free and explore a seamless way to enjoy meals.</p>
+                        </div>
+                        <div class="step-number">01</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-card">
+                        <div class="step-img">
+                            <img src="ASSETS/assets/images/how2.webp" alt="Step 2">
+                        </div>
+                        <div class="step-content">
+                            <h3>Place orders at your preferred eatery</h3>
+                            <p>Browse through a variety of restaurants, choose your favorite dishes, and place an order.</p>
+                        </div>
+                        <div class="step-number">02</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-card">
+                        <div class="step-img">
+                            <img src="ASSETS/assets/images/how3.webp" alt="Step 3">
+                        </div>
+                        <div class="step-content">
+                            <h3>Get it delivered directly to your home</h3>
+                            <p>Enjoy quick and hassle-free food delivery straight to your doorstep, ensuring a delightful experience.</p>
+                        </div>
+                        <div class="step-number">03</div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <p class="tagline text-white">Hungry? Just tap and eat.</p>
+                <div class="hero-btns justify-content-center">
+                    <a href="#" class="app-store-btn dark">
+                        <i class="fab fa-google-play"></i>
+                        <div class="btn-text"><small>GET IT ON</small><strong>Google Play</strong></div>
+                    </a>
+                    <a href="#" class="app-store-btn dark">
+                        <i class="fab fa-apple"></i>
+                        <div class="btn-text"><small>Download on the</small><strong>App Store</strong></div>
+                    </a>
+                </div>
+            </div>
+            <div class="device-mockup text-center mt-5" data-aos="zoom-in-up">
+                <img src="ASSETS/assets/images/device.webp" alt="App Device" class="img-fluid">
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner Section -->
+    <section id="partner" class="partner-section section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="partner-img-wrapper rotate-right dark-bg shadow-lg">
+                        <img src="ASSETS/assets/images/for_restaurant.webp" alt="Partner" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6 partner-content" data-aos="fade-left">
+                    <span class="badge-pill-custom">FOR RESTAURANT</span>
+                    <h2 class="section-title">Win-win for restaurants & users</h2>
+                    <p>Our platform is designed to benefit both users and restaurants, offering efficient ordering and boosted restaurant visibility.</p>
+                    <ul class="feature-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Handling of orders</h4>
+                                <p>Efficient order handling ensures accuracy and reduces wait times.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Sale system connectivity</h4>
+                                <p>Integrated sales systems enable real-time tracking and revenue optimization.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn-custom primary-btn mt-4">Register Your Restaurant</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section id="contact" class="contact-cta-section section-padding">
+        <div class="container">
+            <div class="cta-box shadow-lg" data-aos="flip-up">
+                <img src="ASSETS/assets/images/element_white_3.webp" alt="Decoration" class="decoration top-left">
+                <img src="ASSETS/assets/images/element_white_4.webp" alt="Decoration" class="decoration bottom-right">
+                <div class="row align-items-center">
+                    <div class="col-md-7 d-flex align-items-center">
+                        <img src="ASSETS/assets/images/customer-icon.webp" alt="Support" class="support-icon mr-4">
+                        <div class="cta-text">
+                            <h3>Need support?</h3>
+                            <p>Contact Us anytime for assistance.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-5 text-md-right mt-4 mt-md-0">
+                        <a href="tel:123-456-7890" class="btn-custom primary-btn mr-2"><i class="fas fa-phone mr-2"></i>Call us now</a>
+                        <a href="mailto:someone@example.com" class="btn-custom outline-btn"><i class="fas fa-envelope mr-2"></i>Email us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer section-padding pb-0">
+        <div class="container">
+            <div class="row footer-top">
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <div class="footer-brand">
+                        <img src="ASSETS/assets/images/cc.png" alt="Footer Logo" class="mb-4">
+                        <p>Our food delivery app brings delicious meals from your favorite local restaurants straight to your door—fast, easy, and reliable!</p>
+                        <div class="footer-app-btns mt-4">
+                            <a href="#" class="app-store-btn dark sm">
+                                <i class="fab fa-apple"></i>
+                                <div class="btn-text"><small>Download on the</small><strong>App Store</strong></div>
+                            </a>
+                            <a href="#" class="app-store-btn dark sm">
+                                <i class="fab fa-google-play"></i>
+                                <div class="btn-text"><small>GET IT ON</small><strong>Google Play</strong></div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#why-choose-us">About us</a></li>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#contact">Contact us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <div class="footer-links">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">Support</a></li>
+                            <li><a href="#">Terms & conditions</a></li>
+                            <li><a href="#">Privacy policy</a></li>
+                            <li><a href="#">Cancellation Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-newsletter">
+                        <h4>Subscribe us</h4>
+                        <p>Subscribe our newsleter to receive latest updates regularly!</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                        <small class="text-muted mt-2 d-block">By clicking send you agree to receive messages.</small>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom mt-5">
+                <div class="row py-4 border-top">
+                    <div class="col-md-6 text-center text-md-left">
+                        <p>© Copyrights 2024. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-right">
+                        <p>Design &amp; developed by <span class="highlight">Krishna</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <a href="#" id="back-to-top" class="back-to-top"><i class="fas fa-chevron-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
